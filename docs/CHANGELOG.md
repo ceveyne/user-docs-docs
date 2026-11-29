@@ -9,6 +9,18 @@ Notable changes to this project will be documented in this file.
 
 ---
 
+## [0.1.17] - 2026-11-29 Revision 17
+
+### Added
+
+- Support for Inkling model family.
+
+### Changed
+
+- Changed Agen Model default to Inkling 2 Mini by Thinking Machines.
+
+---
+
 ## [0.1.16] - 2026-11-12 Revision 16
 
 ### Fixed
