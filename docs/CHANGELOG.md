@@ -9,6 +9,14 @@ Notable changes to this project will be documented in this file.
 
 ---
 
+## [0.1.18] - 2026-12-04 Revision 18
+
+### Fixed
+
+- `read_doc` now opens the skill you asked for when reading `<skill>/SKILL.md` as listed by `find_doc`, even if the skill folder itself is a configured directory. Previously it could return the `SKILL.md` of a different skill.
+
+---
+
 ## [0.1.17] - 2026-11-29 Revision 17
 
 ### Added
